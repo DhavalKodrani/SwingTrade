@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T09:05:32",
+  "generated": "2026-12-01T11:31:40",
   "market_state": "PRE",
   "scanned": 6904,
   "candidates": 15,
@@ -33,19 +33,19 @@
       "ema_slow": 33.17,
       "vol_ratio": 8.97,
       "atr_pct": 5.6,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "SAIL",
       "market_state": "PRE",
-      "entry": 24.0,
-      "tp_price": 25.2,
-      "sl_price": 23.52,
+      "entry": 23.82,
+      "tp_price": 25.011,
+      "sl_price": 23.3436,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 20.8333,
+      "shares": 20.9908,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 74.6,
@@ -57,20 +57,20 @@
       "ema_fast": 21.59,
       "ema_slow": 20.6,
       "vol_ratio": 2.04,
-      "atr_pct": 5.54,
-      "asof": "2026-12-01 04:00 EST"
+      "atr_pct": 5.58,
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "NTSK",
       "market_state": "PRE",
-      "entry": 28.13,
-      "tp_price": 29.5365,
-      "sl_price": 27.5674,
+      "entry": 27.5,
+      "tp_price": 28.875,
+      "sl_price": 26.95,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 17.7746,
+      "shares": 18.1818,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 70.5,
@@ -82,8 +82,8 @@
       "ema_fast": 24.33,
       "ema_slow": 21.83,
       "vol_ratio": 2.2,
-      "atr_pct": 6.81,
-      "asof": "2026-12-01 04:00 EST"
+      "atr_pct": 6.96,
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "BLMN",
@@ -108,19 +108,19 @@
       "ema_slow": 9.95,
       "vol_ratio": 1.58,
       "atr_pct": 5.82,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "TME",
       "market_state": "PRE",
-      "entry": 10.14,
-      "tp_price": 10.647,
-      "sl_price": 9.9372,
+      "entry": 10.1803,
+      "tp_price": 10.6893,
+      "sl_price": 9.9767,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 49.3097,
+      "shares": 49.1145,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 67.0,
@@ -132,8 +132,8 @@
       "ema_fast": 9.27,
       "ema_slow": 8.93,
       "vol_ratio": 2.57,
-      "atr_pct": 3.56,
-      "asof": "2026-12-01 04:00 EST"
+      "atr_pct": 3.54,
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "KSS",
@@ -158,7 +158,7 @@
       "ema_slow": 22.61,
       "vol_ratio": 1.55,
       "atr_pct": 5.36,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "ROIV",
@@ -183,7 +183,7 @@
       "ema_slow": 38.27,
       "vol_ratio": 1.54,
       "atr_pct": 3.49,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "ANF",
@@ -208,7 +208,7 @@
       "ema_slow": 150.56,
       "vol_ratio": 1.6,
       "atr_pct": 5.13,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "JAN",
@@ -233,7 +233,7 @@
       "ema_slow": 30.8,
       "vol_ratio": 2.44,
       "atr_pct": 3.11,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "YMM",
@@ -258,7 +258,7 @@
       "ema_slow": 8.65,
       "vol_ratio": 2.55,
       "atr_pct": 3.3,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "PHVS",
@@ -283,7 +283,7 @@
       "ema_slow": 33.06,
       "vol_ratio": 3.7,
       "atr_pct": 4.27,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "ALH",
@@ -308,7 +308,7 @@
       "ema_slow": 23.33,
       "vol_ratio": 1.94,
       "atr_pct": 3.21,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "CBRL",
@@ -333,7 +333,7 @@
       "ema_slow": 65.53,
       "vol_ratio": 1.51,
       "atr_pct": 3.88,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "SKY",
@@ -358,7 +358,7 @@
       "ema_slow": 88.7,
       "vol_ratio": 1.6,
       "atr_pct": 3.55,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     },
     {
       "ticker": "MRSH",
@@ -383,7 +383,7 @@
       "ema_slow": 197.44,
       "vol_ratio": 2.4,
       "atr_pct": 2.16,
-      "asof": "2026-12-01 04:00 EST"
+      "asof": "2026-12-01 06:24 EST"
     }
   ]
 }
