@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T05:26:42",
-  "market_state": "CLOSED",
+  "generated": "2026-12-01T09:05:32",
+  "market_state": "PRE",
   "scanned": 6904,
   "candidates": 15,
   "risk": {
@@ -12,7 +12,7 @@
   "results": [
     {
       "ticker": "LIND",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 40.5379,
       "tp_price": 42.5648,
       "sl_price": 39.7271,
@@ -33,19 +33,19 @@
       "ema_slow": 33.17,
       "vol_ratio": 8.97,
       "atr_pct": 5.6,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "SAIL",
-      "market_state": "CLOSED",
-      "entry": 23.6766,
-      "tp_price": 24.8604,
-      "sl_price": 23.2031,
+      "market_state": "PRE",
+      "entry": 24.0,
+      "tp_price": 25.2,
+      "sl_price": 23.52,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 21.1179,
+      "shares": 20.8333,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 74.6,
@@ -57,20 +57,20 @@
       "ema_fast": 21.59,
       "ema_slow": 20.6,
       "vol_ratio": 2.04,
-      "atr_pct": 5.61,
-      "asof": "2026-12-01 00:21 EST"
+      "atr_pct": 5.54,
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "NTSK",
-      "market_state": "CLOSED",
-      "entry": 27.9261,
-      "tp_price": 29.3224,
-      "sl_price": 27.3676,
+      "market_state": "PRE",
+      "entry": 28.13,
+      "tp_price": 29.5365,
+      "sl_price": 27.5674,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 17.9044,
+      "shares": 17.7746,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 70.5,
@@ -82,12 +82,12 @@
       "ema_fast": 24.33,
       "ema_slow": 21.83,
       "vol_ratio": 2.2,
-      "atr_pct": 6.85,
-      "asof": "2026-12-01 00:21 EST"
+      "atr_pct": 6.81,
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "BLMN",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 11.67,
       "tp_price": 12.2535,
       "sl_price": 11.4366,
@@ -108,19 +108,19 @@
       "ema_slow": 9.95,
       "vol_ratio": 1.58,
       "atr_pct": 5.82,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "TME",
-      "market_state": "CLOSED",
-      "entry": 10.29,
-      "tp_price": 10.8045,
-      "sl_price": 10.0842,
+      "market_state": "PRE",
+      "entry": 10.14,
+      "tp_price": 10.647,
+      "sl_price": 9.9372,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 48.5909,
+      "shares": 49.3097,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 67.0,
@@ -132,12 +132,12 @@
       "ema_fast": 9.27,
       "ema_slow": 8.93,
       "vol_ratio": 2.57,
-      "atr_pct": 3.5,
-      "asof": "2026-12-01 00:21 EST"
+      "atr_pct": 3.56,
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "KSS",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 27.88,
       "tp_price": 29.274,
       "sl_price": 27.3224,
@@ -158,19 +158,19 @@
       "ema_slow": 22.61,
       "vol_ratio": 1.55,
       "atr_pct": 5.36,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "ROIV",
-      "market_state": "CLOSED",
-      "entry": 44.8827,
-      "tp_price": 47.1268,
-      "sl_price": 43.985,
+      "market_state": "PRE",
+      "entry": 44.855,
+      "tp_price": 47.0977,
+      "sl_price": 43.9579,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 11.1401,
+      "shares": 11.147,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 64.5,
@@ -183,11 +183,11 @@
       "ema_slow": 38.27,
       "vol_ratio": 1.54,
       "atr_pct": 3.49,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "ANF",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 187.82,
       "tp_price": 197.211,
       "sl_price": 184.0636,
@@ -208,11 +208,11 @@
       "ema_slow": 150.56,
       "vol_ratio": 1.6,
       "atr_pct": 5.13,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "JAN",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 33.83,
       "tp_price": 35.5215,
       "sl_price": 33.1534,
@@ -233,11 +233,11 @@
       "ema_slow": 30.8,
       "vol_ratio": 2.44,
       "atr_pct": 3.11,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "YMM",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 9.17,
       "tp_price": 9.6285,
       "sl_price": 8.9866,
@@ -258,11 +258,11 @@
       "ema_slow": 8.65,
       "vol_ratio": 2.55,
       "atr_pct": 3.3,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "PHVS",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 34.77,
       "tp_price": 36.5085,
       "sl_price": 34.0746,
@@ -283,11 +283,11 @@
       "ema_slow": 33.06,
       "vol_ratio": 3.7,
       "atr_pct": 4.27,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "ALH",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 26.01,
       "tp_price": 27.3105,
       "sl_price": 25.4898,
@@ -308,11 +308,11 @@
       "ema_slow": 23.33,
       "vol_ratio": 1.94,
       "atr_pct": 3.21,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "CBRL",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 75.73,
       "tp_price": 79.5165,
       "sl_price": 74.2154,
@@ -333,11 +333,11 @@
       "ema_slow": 65.53,
       "vol_ratio": 1.51,
       "atr_pct": 3.88,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "SKY",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 98.22,
       "tp_price": 103.131,
       "sl_price": 96.2556,
@@ -358,11 +358,11 @@
       "ema_slow": 88.7,
       "vol_ratio": 1.6,
       "atr_pct": 3.55,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     },
     {
       "ticker": "MRSH",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 214.75,
       "tp_price": 225.4875,
       "sl_price": 210.455,
@@ -383,7 +383,7 @@
       "ema_slow": 197.44,
       "vol_ratio": 2.4,
       "atr_pct": 2.16,
-      "asof": "2026-12-01 00:21 EST"
+      "asof": "2026-12-01 04:00 EST"
     }
   ]
 }
