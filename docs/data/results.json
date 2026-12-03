@@ -1,13 +1,64 @@
 {
-  "generated": "2026-12-03T15:58:20",
+  "generated": "2026-12-03T17:06:29",
   "market_state": "LIVE",
   "scanned": 6895,
-  "candidates": 0,
+  "candidates": 2,
   "risk": {
     "position_size": 500,
     "tp_pct": 0.05,
     "sl_pct": 0.02,
     "rr_ratio": 2.5
   },
-  "results": []
+  "results": [
+    {
+      "ticker": "VOR",
+      "market_state": "LIVE",
+      "entry": 21.965,
+      "tp_price": 23.0633,
+      "sl_price": 21.5257,
+      "tp_pct": 0.05,
+      "sl_pct": 0.02,
+      "rr_ratio": 2.5,
+      "position_size": 500.0,
+      "shares": 22.7635,
+      "risk_amt": 10.0,
+      "reward_amt": 25.0,
+      "score": 65.4,
+      "prob_band": "Medium",
+      "emp_win_rate": null,
+      "emp_samples": 2,
+      "rsi": 63.3,
+      "macd_hist": 0.2749,
+      "ema_fast": 20.17,
+      "ema_slow": 19.95,
+      "vol_ratio": 2.09,
+      "atr_pct": 6.01,
+      "asof": "2026-12-03 11:58 EST"
+    },
+    {
+      "ticker": "LSCC",
+      "market_state": "LIVE",
+      "entry": 143.175,
+      "tp_price": 150.3338,
+      "sl_price": 140.3115,
+      "tp_pct": 0.05,
+      "sl_pct": 0.02,
+      "rr_ratio": 2.5,
+      "position_size": 500.0,
+      "shares": 3.4922,
+      "risk_amt": 10.0,
+      "reward_amt": 25.0,
+      "score": 63.4,
+      "prob_band": "Medium",
+      "emp_win_rate": null,
+      "emp_samples": 7,
+      "rsi": 66.9,
+      "macd_hist": 3.2748,
+      "ema_fast": 113.43,
+      "ema_slow": 113.19,
+      "vol_ratio": 2.3,
+      "atr_pct": 7.5,
+      "asof": "2026-12-03 11:58 EST"
+    }
+  ]
 }
