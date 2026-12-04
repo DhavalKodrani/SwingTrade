@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T21:35:32",
+  "generated": "2026-12-04T22:20:50",
   "market_state": "POST",
   "scanned": 6894,
   "candidates": 12,
@@ -13,14 +13,14 @@
     {
       "ticker": "DOCU",
       "market_state": "POST",
-      "entry": 88.3,
-      "tp_price": 92.715,
-      "sl_price": 86.534,
+      "entry": 88.435,
+      "tp_price": 92.8568,
+      "sl_price": 86.6663,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 5.6625,
+      "shares": 5.6539,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 81.3,
@@ -31,21 +31,21 @@
       "macd_hist": 0.4502,
       "ema_fast": 79.37,
       "ema_slow": 76.24,
-      "vol_ratio": 3.49,
+      "vol_ratio": 3.5,
       "atr_pct": 4.83,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "IOT",
       "market_state": "POST",
-      "entry": 42.95,
-      "tp_price": 45.0975,
-      "sl_price": 42.091,
+      "entry": 42.97,
+      "tp_price": 45.1185,
+      "sl_price": 42.1106,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 11.6414,
+      "shares": 11.636,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 72.4,
@@ -56,21 +56,21 @@
       "macd_hist": 0.3587,
       "ema_fast": 40.76,
       "ema_slow": 40.61,
-      "vol_ratio": 2.92,
+      "vol_ratio": 2.93,
       "atr_pct": 5.17,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "SWBI",
       "market_state": "POST",
-      "entry": 16.41,
-      "tp_price": 17.2305,
-      "sl_price": 16.0818,
+      "entry": 16.29,
+      "tp_price": 17.1045,
+      "sl_price": 15.9642,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 30.4692,
+      "shares": 30.6937,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 68.5,
@@ -82,20 +82,20 @@
       "ema_fast": 15.48,
       "ema_slow": 14.9,
       "vol_ratio": 3.65,
-      "atr_pct": 4.67,
-      "asof": "2026-12-04 16:28 EST"
+      "atr_pct": 4.7,
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "ATRC",
       "market_state": "POST",
-      "entry": 66.7823,
-      "tp_price": 70.1214,
-      "sl_price": 65.4467,
+      "entry": 65.48,
+      "tp_price": 68.754,
+      "sl_price": 64.1704,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 7.487,
+      "shares": 7.6359,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 68.1,
@@ -107,23 +107,23 @@
       "ema_fast": 56.84,
       "ema_slow": 55.94,
       "vol_ratio": 3.21,
-      "atr_pct": 4.96,
-      "asof": "2026-12-04 16:28 EST"
+      "atr_pct": 5.06,
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "ETON",
       "market_state": "POST",
-      "entry": 72.77,
-      "tp_price": 76.4085,
-      "sl_price": 71.3146,
+      "entry": 72.3332,
+      "tp_price": 75.9499,
+      "sl_price": 70.8865,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 6.871,
+      "shares": 6.9125,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 66.6,
+      "score": 66.7,
       "prob_band": "Medium",
       "emp_win_rate": null,
       "emp_samples": 6,
@@ -131,9 +131,9 @@
       "macd_hist": 0.4131,
       "ema_fast": 63.86,
       "ema_slow": 59.31,
-      "vol_ratio": 1.89,
-      "atr_pct": 5.59,
-      "asof": "2026-12-04 16:28 EST"
+      "vol_ratio": 1.9,
+      "atr_pct": 5.62,
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "CBLL",
@@ -158,7 +158,7 @@
       "ema_slow": 26.86,
       "vol_ratio": 2.04,
       "atr_pct": 4.26,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "KNSA",
@@ -183,7 +183,7 @@
       "ema_slow": 91.2,
       "vol_ratio": 1.82,
       "atr_pct": 3.87,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "AXTA",
@@ -208,19 +208,19 @@
       "ema_slow": 35.61,
       "vol_ratio": 1.93,
       "atr_pct": 2.47,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "VOR",
       "market_state": "POST",
-      "entry": 22.84,
-      "tp_price": 23.982,
-      "sl_price": 22.3832,
+      "entry": 22.88,
+      "tp_price": 24.024,
+      "sl_price": 22.4224,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 21.8914,
+      "shares": 21.8531,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 58.9,
@@ -232,8 +232,8 @@
       "ema_fast": 20.39,
       "ema_slow": 20.05,
       "vol_ratio": 1.65,
-      "atr_pct": 6.39,
-      "asof": "2026-12-04 16:28 EST"
+      "atr_pct": 6.38,
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "CALY",
@@ -258,7 +258,7 @@
       "ema_slow": 16.03,
       "vol_ratio": 2.02,
       "atr_pct": 3.68,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "PRG",
@@ -283,7 +283,7 @@
       "ema_slow": 38.01,
       "vol_ratio": 1.78,
       "atr_pct": 3.94,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     },
     {
       "ticker": "SMRT",
@@ -308,7 +308,7 @@
       "ema_slow": 1.45,
       "vol_ratio": 1.69,
       "atr_pct": 5.28,
-      "asof": "2026-12-04 16:28 EST"
+      "asof": "2026-12-04 17:16 EST"
     }
   ]
 }
