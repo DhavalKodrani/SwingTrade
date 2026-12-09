@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T04:16:27",
+  "generated": "2026-12-09T07:30:58",
   "market_state": "CLOSED",
   "scanned": 6884,
   "candidates": 11,
@@ -33,7 +33,7 @@
       "ema_slow": 25.24,
       "vol_ratio": 2.47,
       "atr_pct": 5.08,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "LUNG",
@@ -58,7 +58,7 @@
       "ema_slow": 2.49,
       "vol_ratio": 2.97,
       "atr_pct": 8.6,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "RPD",
@@ -83,7 +83,7 @@
       "ema_slow": 15.14,
       "vol_ratio": 1.65,
       "atr_pct": 7.25,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "MANU",
@@ -108,7 +108,7 @@
       "ema_slow": 21.4,
       "vol_ratio": 8.07,
       "atr_pct": 4.21,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "UNFI",
@@ -133,7 +133,7 @@
       "ema_slow": 48.32,
       "vol_ratio": 2.42,
       "atr_pct": 4.18,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "DHT",
@@ -158,7 +158,7 @@
       "ema_slow": 21.19,
       "vol_ratio": 1.65,
       "atr_pct": 3.91,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "BNED",
@@ -183,7 +183,7 @@
       "ema_slow": 12.53,
       "vol_ratio": 2.35,
       "atr_pct": 3.61,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "LDOS",
@@ -208,7 +208,7 @@
       "ema_slow": 131.41,
       "vol_ratio": 1.99,
       "atr_pct": 3.47,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "ONC",
@@ -233,7 +233,7 @@
       "ema_slow": 397.91,
       "vol_ratio": 1.95,
       "atr_pct": 2.53,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "BH",
@@ -258,7 +258,7 @@
       "ema_slow": 376.39,
       "vol_ratio": 1.85,
       "atr_pct": 4.48,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     },
     {
       "ticker": "INSW",
@@ -283,7 +283,7 @@
       "ema_slow": 104.22,
       "vol_ratio": 1.53,
       "atr_pct": 3.68,
-      "asof": "2026-12-08 23:10 EST"
+      "asof": "2026-12-09 02:24 EST"
     }
   ]
 }
