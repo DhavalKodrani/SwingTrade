@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T08:29:16",
-  "market_state": "CLOSED",
+  "generated": "2026-12-10T11:05:16",
+  "market_state": "PRE",
   "scanned": 6886,
   "candidates": 8,
   "risk": {
@@ -12,7 +12,7 @@
   "results": [
     {
       "ticker": "MBX",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 79.5906,
       "tp_price": 83.5701,
       "sl_price": 77.9988,
@@ -33,19 +33,19 @@
       "ema_slow": 56.97,
       "vol_ratio": 8.62,
       "atr_pct": 7.92,
-      "asof": "2026-12-10 03:23 EST"
+      "asof": "2026-12-10 05:58 EST"
     },
     {
       "ticker": "VKTX",
-      "market_state": "CLOSED",
-      "entry": 34.8732,
-      "tp_price": 36.6169,
-      "sl_price": 34.1757,
+      "market_state": "PRE",
+      "entry": 34.69,
+      "tp_price": 36.4245,
+      "sl_price": 33.9962,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 14.3377,
+      "shares": 14.4134,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 68.4,
@@ -57,12 +57,12 @@
       "ema_fast": 30.95,
       "ema_slow": 29.95,
       "vol_ratio": 2.1,
-      "atr_pct": 5.83,
-      "asof": "2026-12-10 03:23 EST"
+      "atr_pct": 5.86,
+      "asof": "2026-12-10 05:58 EST"
     },
     {
       "ticker": "AAON",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 90.5,
       "tp_price": 95.025,
       "sl_price": 88.69,
@@ -83,19 +83,19 @@
       "ema_slow": 78.75,
       "vol_ratio": 1.85,
       "atr_pct": 6.15,
-      "asof": "2026-12-10 03:23 EST"
+      "asof": "2026-12-10 05:58 EST"
     },
     {
       "ticker": "PRCH",
-      "market_state": "CLOSED",
-      "entry": 24.11,
-      "tp_price": 25.3155,
-      "sl_price": 23.6278,
+      "market_state": "PRE",
+      "entry": 23.86,
+      "tp_price": 25.053,
+      "sl_price": 23.3828,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 20.7383,
+      "shares": 20.9556,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 65.7,
@@ -107,12 +107,12 @@
       "ema_fast": 21.59,
       "ema_slow": 20.03,
       "vol_ratio": 2.1,
-      "atr_pct": 4.83,
-      "asof": "2026-12-10 03:23 EST"
+      "atr_pct": 4.88,
+      "asof": "2026-12-10 05:58 EST"
     },
     {
       "ticker": "VAC",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 120.66,
       "tp_price": 126.693,
       "sl_price": 118.2468,
@@ -133,19 +133,19 @@
       "ema_slow": 110.5,
       "vol_ratio": 3.01,
       "atr_pct": 3.92,
-      "asof": "2026-12-10 03:23 EST"
+      "asof": "2026-12-10 05:58 EST"
     },
     {
       "ticker": "OC",
-      "market_state": "CLOSED",
-      "entry": 136.99,
-      "tp_price": 143.8395,
-      "sl_price": 134.2502,
+      "market_state": "PRE",
+      "entry": 135.1,
+      "tp_price": 141.855,
+      "sl_price": 132.398,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 3.6499,
+      "shares": 3.701,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 64.4,
@@ -157,12 +157,12 @@
       "ema_fast": 122.01,
       "ema_slow": 121.43,
       "vol_ratio": 2.42,
-      "atr_pct": 4.03,
-      "asof": "2026-12-10 03:23 EST"
+      "atr_pct": 4.09,
+      "asof": "2026-12-10 05:58 EST"
     },
     {
       "ticker": "UNFI",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 55.6,
       "tp_price": 58.38,
       "sl_price": 54.488,
@@ -183,11 +183,11 @@
       "ema_slow": 48.6,
       "vol_ratio": 1.82,
       "atr_pct": 4.31,
-      "asof": "2026-12-10 03:23 EST"
+      "asof": "2026-12-10 05:58 EST"
     },
     {
       "ticker": "IRD",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 4.8993,
       "tp_price": 5.1443,
       "sl_price": 4.8013,
@@ -208,7 +208,7 @@
       "ema_slow": 4.32,
       "vol_ratio": 1.79,
       "atr_pct": 6.32,
-      "asof": "2026-12-10 03:23 EST"
+      "asof": "2026-12-10 05:58 EST"
     }
   ]
 }
