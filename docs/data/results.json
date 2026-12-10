@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T04:15:19",
+  "generated": "2026-12-10T05:30:09",
   "market_state": "CLOSED",
-  "scanned": 6886,
+  "scanned": 6885,
   "candidates": 8,
   "risk": {
     "position_size": 500,
@@ -33,7 +33,7 @@
       "ema_slow": 56.97,
       "vol_ratio": 8.62,
       "atr_pct": 7.92,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     },
     {
       "ticker": "VKTX",
@@ -58,7 +58,7 @@
       "ema_slow": 29.95,
       "vol_ratio": 2.1,
       "atr_pct": 5.83,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     },
     {
       "ticker": "AAON",
@@ -83,7 +83,7 @@
       "ema_slow": 78.75,
       "vol_ratio": 1.85,
       "atr_pct": 6.15,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     },
     {
       "ticker": "PRCH",
@@ -108,7 +108,7 @@
       "ema_slow": 20.03,
       "vol_ratio": 2.1,
       "atr_pct": 4.83,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     },
     {
       "ticker": "VAC",
@@ -133,7 +133,7 @@
       "ema_slow": 110.5,
       "vol_ratio": 3.01,
       "atr_pct": 3.92,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     },
     {
       "ticker": "OC",
@@ -158,7 +158,7 @@
       "ema_slow": 121.43,
       "vol_ratio": 2.42,
       "atr_pct": 4.03,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     },
     {
       "ticker": "UNFI",
@@ -183,7 +183,7 @@
       "ema_slow": 48.6,
       "vol_ratio": 1.82,
       "atr_pct": 4.31,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     },
     {
       "ticker": "IRD",
@@ -208,7 +208,7 @@
       "ema_slow": 4.32,
       "vol_ratio": 1.79,
       "atr_pct": 6.32,
-      "asof": "2026-12-09 23:08 EST"
+      "asof": "2026-12-10 00:22 EST"
     }
   ]
 }
