@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T14:49:58",
+  "generated": "2026-12-15T16:27:21",
   "market_state": "LIVE",
-  "scanned": 6878,
+  "scanned": 6879,
   "candidates": 1,
   "risk": {
     "position_size": 500,
@@ -13,27 +13,27 @@
     {
       "ticker": "RYTM",
       "market_state": "LIVE",
-      "entry": 127.355,
-      "tp_price": 133.7228,
-      "sl_price": 124.8079,
+      "entry": 127.2,
+      "tp_price": 133.56,
+      "sl_price": 124.656,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 3.926,
+      "shares": 3.9308,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 63.9,
+      "score": 64.0,
       "prob_band": "Medium",
       "emp_win_rate": null,
       "emp_samples": 4,
-      "rsi": 68.0,
-      "macd_hist": 0.1105,
-      "ema_fast": 119.49,
-      "ema_slow": 111.47,
-      "vol_ratio": 3.95,
-      "atr_pct": 3.45,
-      "asof": "2026-12-15 09:43 EST"
+      "rsi": 67.7,
+      "macd_hist": 0.1016,
+      "ema_fast": 119.48,
+      "ema_slow": 111.46,
+      "vol_ratio": 7.5,
+      "atr_pct": 3.46,
+      "asof": "2026-12-15 11:20 EST"
     }
   ]
 }
