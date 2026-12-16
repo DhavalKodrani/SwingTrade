@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:52:50",
+  "generated": "2026-12-16T22:33:44",
   "market_state": "POST",
   "scanned": 6880,
   "candidates": 11,
@@ -33,19 +33,19 @@
       "ema_slow": 19.47,
       "vol_ratio": 10.25,
       "atr_pct": 5.4,
-      "asof": "2026-12-16 16:43 EST"
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "ORKA",
       "market_state": "POST",
-      "entry": 121.75,
-      "tp_price": 127.8375,
-      "sl_price": 119.315,
+      "entry": 121.69,
+      "tp_price": 127.7745,
+      "sl_price": 119.2562,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 4.1068,
+      "shares": 4.1088,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 84.2,
@@ -56,21 +56,21 @@
       "macd_hist": 0.9312,
       "ema_fast": 102.94,
       "ema_slow": 98.44,
-      "vol_ratio": 3.58,
-      "atr_pct": 6.26,
-      "asof": "2026-12-16 16:43 EST"
+      "vol_ratio": 3.61,
+      "atr_pct": 6.27,
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "RSVR",
       "market_state": "POST",
-      "entry": 11.68,
-      "tp_price": 12.264,
-      "sl_price": 11.4464,
+      "entry": 11.66,
+      "tp_price": 12.243,
+      "sl_price": 11.4268,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 42.8082,
+      "shares": 42.8816,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 72.2,
@@ -81,9 +81,34 @@
       "macd_hist": 0.0454,
       "ema_fast": 10.7,
       "ema_slow": 10.32,
-      "vol_ratio": 6.52,
-      "atr_pct": 3.99,
-      "asof": "2026-12-16 16:43 EST"
+      "vol_ratio": 6.55,
+      "atr_pct": 4.0,
+      "asof": "2026-12-16 17:27 EST"
+    },
+    {
+      "ticker": "PVLA",
+      "market_state": "POST",
+      "entry": 181.2,
+      "tp_price": 190.26,
+      "sl_price": 177.576,
+      "tp_pct": 0.05,
+      "sl_pct": 0.02,
+      "rr_ratio": 2.5,
+      "position_size": 500.0,
+      "shares": 2.7594,
+      "risk_amt": 10.0,
+      "reward_amt": 25.0,
+      "score": 69.3,
+      "prob_band": "Medium-High",
+      "emp_win_rate": null,
+      "emp_samples": 4,
+      "rsi": 68.8,
+      "macd_hist": 1.3803,
+      "ema_fast": 161.61,
+      "ema_slow": 154.2,
+      "vol_ratio": 2.15,
+      "atr_pct": 4.78,
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "IMMR",
@@ -108,19 +133,19 @@
       "ema_slow": 7.01,
       "vol_ratio": 6.98,
       "atr_pct": 3.8,
-      "asof": "2026-12-16 16:43 EST"
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "IRDM",
       "market_state": "POST",
-      "entry": 48.3346,
-      "tp_price": 50.7513,
-      "sl_price": 47.3679,
+      "entry": 48.24,
+      "tp_price": 50.652,
+      "sl_price": 47.2752,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 10.3446,
+      "shares": 10.3648,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 66.4,
@@ -132,8 +157,8 @@
       "ema_fast": 45.75,
       "ema_slow": 45.53,
       "vol_ratio": 8.1,
-      "atr_pct": 2.88,
-      "asof": "2026-12-16 16:43 EST"
+      "atr_pct": 2.89,
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "AVLN",
@@ -156,9 +181,9 @@
       "macd_hist": 0.2025,
       "ema_fast": 32.19,
       "ema_slow": 30.63,
-      "vol_ratio": 1.77,
+      "vol_ratio": 1.78,
       "atr_pct": 6.38,
-      "asof": "2026-12-16 16:43 EST"
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "NHP",
@@ -183,19 +208,19 @@
       "ema_slow": 15.55,
       "vol_ratio": 4.97,
       "atr_pct": 4.83,
-      "asof": "2026-12-16 16:43 EST"
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "RLAY",
       "market_state": "POST",
-      "entry": 23.3256,
-      "tp_price": 24.4919,
-      "sl_price": 22.8591,
+      "entry": 23.5171,
+      "tp_price": 24.693,
+      "sl_price": 23.0468,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 21.4357,
+      "shares": 21.2611,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 64.2,
@@ -207,33 +232,8 @@
       "ema_fast": 19.57,
       "ema_slow": 18.84,
       "vol_ratio": 1.73,
-      "atr_pct": 5.51,
-      "asof": "2026-12-16 16:43 EST"
-    },
-    {
-      "ticker": "PVLA",
-      "market_state": "POST",
-      "entry": 181.2,
-      "tp_price": 190.26,
-      "sl_price": 177.576,
-      "tp_pct": 0.05,
-      "sl_pct": 0.02,
-      "rr_ratio": 2.5,
-      "position_size": 500.0,
-      "shares": 2.7594,
-      "risk_amt": 10.0,
-      "reward_amt": 25.0,
-      "score": 63.3,
-      "prob_band": "Medium",
-      "emp_win_rate": null,
-      "emp_samples": 4,
-      "rsi": 68.8,
-      "macd_hist": 1.3803,
-      "ema_fast": 161.61,
-      "ema_slow": 154.2,
-      "vol_ratio": 1.7,
-      "atr_pct": 4.78,
-      "asof": "2026-12-16 16:43 EST"
+      "atr_pct": 5.46,
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "RDWR",
@@ -258,7 +258,7 @@
       "ema_slow": 35.54,
       "vol_ratio": 1.71,
       "atr_pct": 5.09,
-      "asof": "2026-12-16 16:43 EST"
+      "asof": "2026-12-16 17:27 EST"
     },
     {
       "ticker": "HAE",
@@ -283,7 +283,7 @@
       "ema_slow": 119.81,
       "vol_ratio": 1.83,
       "atr_pct": 2.69,
-      "asof": "2026-12-16 16:43 EST"
+      "asof": "2026-12-16 17:27 EST"
     }
   ]
 }
