@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:02:40",
-  "market_state": "CLOSED",
+  "generated": "2026-12-16T10:10:08",
+  "market_state": "PRE",
   "scanned": 6876,
   "candidates": 11,
   "risk": {
@@ -12,7 +12,7 @@
   "results": [
     {
       "ticker": "INDP",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 5.16,
       "tp_price": 5.418,
       "sl_price": 5.0568,
@@ -33,11 +33,11 @@
       "ema_slow": 3.21,
       "vol_ratio": 2.91,
       "atr_pct": 8.84,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "LSCC",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 156.02,
       "tp_price": 163.821,
       "sl_price": 152.8996,
@@ -58,11 +58,11 @@
       "ema_slow": 120.59,
       "vol_ratio": 2.33,
       "atr_pct": 7.01,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "TSAT",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 52.04,
       "tp_price": 54.642,
       "sl_price": 50.9992,
@@ -83,11 +83,11 @@
       "ema_slow": 44.77,
       "vol_ratio": 1.88,
       "atr_pct": 6.8,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "TRLN",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 32.0,
       "tp_price": 33.6,
       "sl_price": 31.36,
@@ -108,11 +108,11 @@
       "ema_slow": 23.64,
       "vol_ratio": 2.13,
       "atr_pct": 10.21,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "RYTM",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 127.74,
       "tp_price": 134.127,
       "sl_price": 125.1852,
@@ -133,11 +133,11 @@
       "ema_slow": 110.82,
       "vol_ratio": 2.9,
       "atr_pct": 3.68,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "MLAB",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 145.95,
       "tp_price": 153.2475,
       "sl_price": 143.031,
@@ -158,11 +158,11 @@
       "ema_slow": 134.38,
       "vol_ratio": 2.02,
       "atr_pct": 4.07,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "VSTS",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 16.5,
       "tp_price": 17.325,
       "sl_price": 16.17,
@@ -183,11 +183,11 @@
       "ema_slow": 14.88,
       "vol_ratio": 1.8,
       "atr_pct": 4.0,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "BBNX",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 24.189,
       "tp_price": 25.3985,
       "sl_price": 23.7052,
@@ -208,11 +208,11 @@
       "ema_slow": 17.32,
       "vol_ratio": 1.91,
       "atr_pct": 6.47,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "SGHT",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 13.53,
       "tp_price": 14.2065,
       "sl_price": 13.2594,
@@ -233,11 +233,11 @@
       "ema_slow": 10.61,
       "vol_ratio": 1.59,
       "atr_pct": 4.86,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "MICC",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 20.55,
       "tp_price": 21.5775,
       "sl_price": 20.139,
@@ -258,11 +258,11 @@
       "ema_slow": 19.42,
       "vol_ratio": 2.42,
       "atr_pct": 2.26,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     },
     {
       "ticker": "TMCI",
-      "market_state": "CLOSED",
+      "market_state": "PRE",
       "entry": 5.07,
       "tp_price": 5.3235,
       "sl_price": 4.9686,
@@ -283,7 +283,7 @@
       "ema_slow": 4.41,
       "vol_ratio": 1.81,
       "atr_pct": 9.09,
-      "asof": "2026-12-16 03:57 EST"
+      "asof": "2026-12-16 05:01 EST"
     }
   ]
 }
