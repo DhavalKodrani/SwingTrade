@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T20:28:15",
-  "market_state": "LIVE",
-  "scanned": 6866,
+  "generated": "2026-12-23T23:53:01",
+  "market_state": "POST",
+  "scanned": 6867,
   "candidates": 1,
   "risk": {
     "position_size": 500,
@@ -11,29 +11,29 @@
   },
   "results": [
     {
-      "ticker": "HIHO",
-      "market_state": "LIVE",
-      "entry": 1.0,
-      "tp_price": 1.05,
-      "sl_price": 0.98,
+      "ticker": "ELMT",
+      "market_state": "POST",
+      "entry": 24.77,
+      "tp_price": 26.0085,
+      "sl_price": 24.2746,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 500.0,
+      "shares": 20.1857,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 85.3,
-      "prob_band": "High (aim 75-80%)",
+      "score": 60.4,
+      "prob_band": "Medium",
       "emp_win_rate": null,
-      "emp_samples": 1,
-      "rsi": 68.2,
-      "macd_hist": 0.015,
-      "ema_fast": 0.67,
-      "ema_slow": 0.65,
-      "vol_ratio": 18.13,
-      "atr_pct": 13.41,
-      "asof": "2026-12-23 15:21 EST"
+      "emp_samples": 2,
+      "rsi": 69.7,
+      "macd_hist": 0.7947,
+      "ema_fast": 20.34,
+      "ema_slow": 19.85,
+      "vol_ratio": 1.67,
+      "atr_pct": 6.7,
+      "asof": "2026-12-23 18:46 EST"
     }
   ]
 }
