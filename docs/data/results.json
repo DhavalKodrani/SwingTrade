@@ -1,13 +1,39 @@
 {
-  "generated": "2026-12-23T19:42:00",
+  "generated": "2026-12-23T20:28:15",
   "market_state": "LIVE",
-  "scanned": 6867,
-  "candidates": 0,
+  "scanned": 6866,
+  "candidates": 1,
   "risk": {
     "position_size": 500,
     "tp_pct": 0.05,
     "sl_pct": 0.02,
     "rr_ratio": 2.5
   },
-  "results": []
+  "results": [
+    {
+      "ticker": "HIHO",
+      "market_state": "LIVE",
+      "entry": 1.0,
+      "tp_price": 1.05,
+      "sl_price": 0.98,
+      "tp_pct": 0.05,
+      "sl_pct": 0.02,
+      "rr_ratio": 2.5,
+      "position_size": 500.0,
+      "shares": 500.0,
+      "risk_amt": 10.0,
+      "reward_amt": 25.0,
+      "score": 85.3,
+      "prob_band": "High (aim 75-80%)",
+      "emp_win_rate": null,
+      "emp_samples": 1,
+      "rsi": 68.2,
+      "macd_hist": 0.015,
+      "ema_fast": 0.67,
+      "ema_slow": 0.65,
+      "vol_ratio": 18.13,
+      "atr_pct": 13.41,
+      "asof": "2026-12-23 15:21 EST"
+    }
+  ]
 }
