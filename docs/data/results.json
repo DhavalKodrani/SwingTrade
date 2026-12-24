@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T19:39:10",
+  "generated": "2026-12-24T20:32:50",
   "market_state": "LIVE",
-  "scanned": 6863,
+  "scanned": 6862,
   "candidates": 3,
   "risk": {
     "position_size": 500,
@@ -13,14 +13,14 @@
     {
       "ticker": "CMRC",
       "market_state": "LIVE",
-      "entry": 4.1,
-      "tp_price": 4.305,
-      "sl_price": 4.018,
+      "entry": 4.1003,
+      "tp_price": 4.3053,
+      "sl_price": 4.0183,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 121.9512,
+      "shares": 121.9423,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 77.8,
@@ -33,19 +33,19 @@
       "ema_slow": 3.39,
       "vol_ratio": 14.22,
       "atr_pct": 5.92,
-      "asof": "2026-12-24 14:31 EST"
+      "asof": "2026-12-24 15:24 EST"
     },
     {
       "ticker": "KXIN",
       "market_state": "LIVE",
-      "entry": 5.88,
-      "tp_price": 6.174,
-      "sl_price": 5.7624,
+      "entry": 6.0,
+      "tp_price": 6.3,
+      "sl_price": 5.88,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 85.034,
+      "shares": 83.3333,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 75.9,
@@ -57,8 +57,8 @@
       "ema_fast": 3.89,
       "ema_slow": 3.22,
       "vol_ratio": 2.21,
-      "atr_pct": 11.13,
-      "asof": "2026-12-24 14:31 EST"
+      "atr_pct": 10.9,
+      "asof": "2026-12-24 15:24 EST"
     },
     {
       "ticker": "HSAI",
@@ -83,7 +83,7 @@
       "ema_slow": 14.5,
       "vol_ratio": 1.53,
       "atr_pct": 5.18,
-      "asof": "2026-12-24 14:31 EST"
+      "asof": "2026-12-24 15:24 EST"
     }
   ]
 }
