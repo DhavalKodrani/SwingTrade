@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T19:26:09",
+  "generated": "2026-12-25T20:26:31",
   "market_state": "LIVE",
-  "scanned": 6862,
+  "scanned": 6863,
   "candidates": 4,
   "risk": {
     "position_size": 500,
@@ -33,7 +33,7 @@
       "ema_slow": 3.39,
       "vol_ratio": 14.24,
       "atr_pct": 5.92,
-      "asof": "2026-12-25 14:18 EST"
+      "asof": "2026-12-25 15:20 EST"
     },
     {
       "ticker": "KXIN",
@@ -58,7 +58,7 @@
       "ema_slow": 3.22,
       "vol_ratio": 2.26,
       "atr_pct": 10.96,
-      "asof": "2026-12-25 14:18 EST"
+      "asof": "2026-12-25 15:20 EST"
     },
     {
       "ticker": "XPER",
@@ -83,7 +83,7 @@
       "ema_slow": 5.69,
       "vol_ratio": 2.38,
       "atr_pct": 3.95,
-      "asof": "2026-12-25 14:18 EST"
+      "asof": "2026-12-25 15:20 EST"
     },
     {
       "ticker": "HSAI",
@@ -108,7 +108,7 @@
       "ema_slow": 14.5,
       "vol_ratio": 1.53,
       "atr_pct": 5.18,
-      "asof": "2026-12-25 14:18 EST"
+      "asof": "2026-12-25 15:20 EST"
     }
   ]
 }
