@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T23:43:06",
-  "market_state": "POST",
+  "generated": "2026-12-25T02:57:28",
+  "market_state": "CLOSED",
   "scanned": 6862,
   "candidates": 4,
   "risk": {
@@ -12,7 +12,7 @@
   "results": [
     {
       "ticker": "CMRC",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 4.1019,
       "tp_price": 4.307,
       "sl_price": 4.0199,
@@ -33,11 +33,11 @@
       "ema_slow": 3.39,
       "vol_ratio": 14.24,
       "atr_pct": 5.92,
-      "asof": "2026-12-24 18:38 EST"
+      "asof": "2026-12-24 21:51 EST"
     },
     {
       "ticker": "KXIN",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 6.0,
       "tp_price": 6.3,
       "sl_price": 5.88,
@@ -57,12 +57,12 @@
       "ema_fast": 3.89,
       "ema_slow": 3.22,
       "vol_ratio": 2.26,
-      "atr_pct": 10.9,
-      "asof": "2026-12-24 18:38 EST"
+      "atr_pct": 10.96,
+      "asof": "2026-12-24 21:51 EST"
     },
     {
       "ticker": "XPER",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 6.12,
       "tp_price": 6.426,
       "sl_price": 5.9976,
@@ -83,11 +83,11 @@
       "ema_slow": 5.69,
       "vol_ratio": 2.38,
       "atr_pct": 3.95,
-      "asof": "2026-12-24 18:38 EST"
+      "asof": "2026-12-24 21:51 EST"
     },
     {
       "ticker": "HSAI",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 17.6744,
       "tp_price": 18.5581,
       "sl_price": 17.3209,
@@ -108,7 +108,7 @@
       "ema_slow": 14.5,
       "vol_ratio": 1.53,
       "atr_pct": 5.18,
-      "asof": "2026-12-24 18:38 EST"
+      "asof": "2026-12-24 21:51 EST"
     }
   ]
 }
