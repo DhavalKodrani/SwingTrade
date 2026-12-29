@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:26:24",
+  "generated": "2026-12-29T00:06:20",
   "market_state": "POST",
   "scanned": 6861,
   "candidates": 2,
@@ -33,7 +33,7 @@
       "ema_slow": 10.59,
       "vol_ratio": 2.27,
       "atr_pct": 3.94,
-      "asof": "2026-12-28 18:21 EST"
+      "asof": "2026-12-28 19:01 EST"
     },
     {
       "ticker": "CMRC",
@@ -58,7 +58,7 @@
       "ema_slow": 3.42,
       "vol_ratio": 2.16,
       "atr_pct": 5.57,
-      "asof": "2026-12-28 18:21 EST"
+      "asof": "2026-12-28 19:01 EST"
     }
   ]
 }
