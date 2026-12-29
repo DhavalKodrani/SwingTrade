@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29T00:06:20",
-  "market_state": "POST",
-  "scanned": 6861,
+  "generated": "2026-12-29T02:37:44",
+  "market_state": "CLOSED",
+  "scanned": 6852,
   "candidates": 2,
   "risk": {
     "position_size": 500,
@@ -11,8 +11,33 @@
   },
   "results": [
     {
+      "ticker": "CMRC",
+      "market_state": "CLOSED",
+      "entry": 4.1122,
+      "tp_price": 4.3178,
+      "sl_price": 4.03,
+      "tp_pct": 0.05,
+      "sl_pct": 0.02,
+      "rr_ratio": 2.5,
+      "position_size": 500.0,
+      "shares": 121.5894,
+      "risk_amt": 10.0,
+      "reward_amt": 25.0,
+      "score": 77.8,
+      "prob_band": "Medium-High",
+      "emp_win_rate": null,
+      "emp_samples": 4,
+      "rsi": 67.1,
+      "macd_hist": 0.0503,
+      "ema_fast": 3.44,
+      "ema_slow": 3.39,
+      "vol_ratio": 14.24,
+      "atr_pct": 5.9,
+      "asof": "2026-12-28 21:31 EST"
+    },
+    {
       "ticker": "LUXE",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 11.83,
       "tp_price": 12.4215,
       "sl_price": 11.5934,
@@ -33,32 +58,7 @@
       "ema_slow": 10.59,
       "vol_ratio": 2.27,
       "atr_pct": 3.94,
-      "asof": "2026-12-28 19:01 EST"
-    },
-    {
-      "ticker": "CMRC",
-      "market_state": "POST",
-      "entry": 4.1122,
-      "tp_price": 4.3178,
-      "sl_price": 4.03,
-      "tp_pct": 0.05,
-      "sl_pct": 0.02,
-      "rr_ratio": 2.5,
-      "position_size": 500.0,
-      "shares": 121.5894,
-      "risk_amt": 10.0,
-      "reward_amt": 25.0,
-      "score": 64.5,
-      "prob_band": "Medium",
-      "emp_win_rate": null,
-      "emp_samples": 4,
-      "rsi": 65.9,
-      "macd_hist": 0.0796,
-      "ema_fast": 3.5,
-      "ema_slow": 3.42,
-      "vol_ratio": 2.16,
-      "atr_pct": 5.57,
-      "asof": "2026-12-28 19:01 EST"
+      "asof": "2026-12-28 21:31 EST"
     }
   ]
 }
