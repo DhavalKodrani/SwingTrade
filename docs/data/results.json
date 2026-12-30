@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T00:56:32",
-  "market_state": "POST",
-  "scanned": 6857,
+  "generated": "2026-12-30T03:18:50",
+  "market_state": "CLOSED",
+  "scanned": 6851,
   "candidates": 8,
   "risk": {
     "position_size": 500,
@@ -12,18 +12,18 @@
   "results": [
     {
       "ticker": "NLST",
-      "market_state": "POST",
-      "entry": 6.5,
-      "tp_price": 6.825,
-      "sl_price": 6.37,
+      "market_state": "CLOSED",
+      "entry": 6.44,
+      "tp_price": 6.762,
+      "sl_price": 6.3112,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 76.9231,
+      "shares": 77.6398,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 76.5,
+      "score": 76.6,
       "prob_band": "Medium-High",
       "emp_win_rate": null,
       "emp_samples": 5,
@@ -31,13 +31,13 @@
       "macd_hist": 0.1564,
       "ema_fast": 5.4,
       "ema_slow": 5.34,
-      "vol_ratio": 2.91,
-      "atr_pct": 7.77,
-      "asof": "2026-12-29 19:51 EST"
+      "vol_ratio": 2.92,
+      "atr_pct": 7.85,
+      "asof": "2026-12-29 22:11 EST"
     },
     {
       "ticker": "BST",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 45.49,
       "tp_price": 47.7645,
       "sl_price": 44.5802,
@@ -58,19 +58,19 @@
       "ema_slow": 43.01,
       "vol_ratio": 3.04,
       "atr_pct": 3.31,
-      "asof": "2026-12-29 19:51 EST"
+      "asof": "2026-12-29 22:11 EST"
     },
     {
       "ticker": "YOU",
-      "market_state": "POST",
-      "entry": 59.85,
-      "tp_price": 62.8425,
-      "sl_price": 58.653,
+      "market_state": "CLOSED",
+      "entry": 59.6214,
+      "tp_price": 62.6025,
+      "sl_price": 58.429,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 8.3542,
+      "shares": 8.3863,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
       "score": 72.6,
@@ -82,12 +82,12 @@
       "ema_fast": 55.1,
       "ema_slow": 52.85,
       "vol_ratio": 1.91,
-      "atr_pct": 5.55,
-      "asof": "2026-12-29 19:51 EST"
+      "atr_pct": 5.57,
+      "asof": "2026-12-29 22:11 EST"
     },
     {
       "ticker": "AVAH",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 13.5774,
       "tp_price": 14.2563,
       "sl_price": 13.3059,
@@ -108,11 +108,11 @@
       "ema_slow": 12.59,
       "vol_ratio": 2.83,
       "atr_pct": 3.8,
-      "asof": "2026-12-29 19:51 EST"
+      "asof": "2026-12-29 22:11 EST"
     },
     {
       "ticker": "CMRC",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 4.1007,
       "tp_price": 4.3057,
       "sl_price": 4.0187,
@@ -133,11 +133,11 @@
       "ema_slow": 3.44,
       "vol_ratio": 1.85,
       "atr_pct": 5.22,
-      "asof": "2026-12-29 19:51 EST"
+      "asof": "2026-12-29 22:11 EST"
     },
     {
       "ticker": "NGL",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 17.28,
       "tp_price": 18.144,
       "sl_price": 16.9344,
@@ -158,11 +158,11 @@
       "ema_slow": 15.09,
       "vol_ratio": 2.15,
       "atr_pct": 4.64,
-      "asof": "2026-12-29 19:51 EST"
+      "asof": "2026-12-29 22:11 EST"
     },
     {
       "ticker": "BWLP",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 24.55,
       "tp_price": 25.7775,
       "sl_price": 24.059,
@@ -183,11 +183,11 @@
       "ema_slow": 22.5,
       "vol_ratio": 2.29,
       "atr_pct": 3.16,
-      "asof": "2026-12-29 19:51 EST"
+      "asof": "2026-12-29 22:11 EST"
     },
     {
       "ticker": "HLIT",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 11.26,
       "tp_price": 11.823,
       "sl_price": 11.0348,
@@ -207,8 +207,8 @@
       "ema_fast": 10.83,
       "ema_slow": 10.72,
       "vol_ratio": 2.71,
-      "atr_pct": 3.98,
-      "asof": "2026-12-29 19:51 EST"
+      "atr_pct": 3.97,
+      "asof": "2026-12-29 22:11 EST"
     }
   ]
 }
