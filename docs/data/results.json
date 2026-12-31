@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31T00:38:25",
-  "market_state": "POST",
-  "scanned": 6851,
+  "generated": "2026-12-31T03:26:14",
+  "market_state": "CLOSED",
+  "scanned": 6850,
   "candidates": 7,
   "risk": {
     "position_size": 500,
@@ -12,18 +12,18 @@
   "results": [
     {
       "ticker": "OKTA",
-      "market_state": "POST",
-      "entry": 258.8609,
-      "tp_price": 271.8039,
-      "sl_price": 253.6837,
+      "market_state": "CLOSED",
+      "entry": 258.17,
+      "tp_price": 271.0785,
+      "sl_price": 253.0066,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 1.9315,
+      "shares": 1.9367,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 69.4,
+      "score": 69.5,
       "prob_band": "Medium-High",
       "emp_win_rate": null,
       "emp_samples": 6,
@@ -31,13 +31,13 @@
       "macd_hist": 3.4667,
       "ema_fast": 221.81,
       "ema_slow": 208.96,
-      "vol_ratio": 1.61,
-      "atr_pct": 5.2,
-      "asof": "2026-12-30 19:32 EST"
+      "vol_ratio": 1.62,
+      "atr_pct": 5.22,
+      "asof": "2026-12-30 22:18 EST"
     },
     {
       "ticker": "EE",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 45.1,
       "tp_price": 47.355,
       "sl_price": 44.198,
@@ -58,11 +58,11 @@
       "ema_slow": 38.41,
       "vol_ratio": 2.31,
       "atr_pct": 3.12,
-      "asof": "2026-12-30 19:32 EST"
+      "asof": "2026-12-30 22:18 EST"
     },
     {
       "ticker": "PANL",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 9.99,
       "tp_price": 10.4895,
       "sl_price": 9.7902,
@@ -83,11 +83,11 @@
       "ema_slow": 8.69,
       "vol_ratio": 1.83,
       "atr_pct": 3.5,
-      "asof": "2026-12-30 19:32 EST"
+      "asof": "2026-12-30 22:18 EST"
     },
     {
       "ticker": "BH",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 430.14,
       "tp_price": 451.647,
       "sl_price": 421.5372,
@@ -98,7 +98,7 @@
       "shares": 1.1624,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 63.8,
+      "score": 63.9,
       "prob_band": "Medium",
       "emp_win_rate": null,
       "emp_samples": 6,
@@ -106,24 +106,24 @@
       "macd_hist": 0.9,
       "ema_fast": 409.45,
       "ema_slow": 394.02,
-      "vol_ratio": 2.17,
+      "vol_ratio": 2.18,
       "atr_pct": 3.68,
-      "asof": "2026-12-30 19:32 EST"
+      "asof": "2026-12-30 22:18 EST"
     },
     {
       "ticker": "NLST",
-      "market_state": "POST",
-      "entry": 6.68,
-      "tp_price": 7.014,
-      "sl_price": 6.5464,
+      "market_state": "CLOSED",
+      "entry": 6.66,
+      "tp_price": 6.993,
+      "sl_price": 6.5268,
       "tp_pct": 0.05,
       "sl_pct": 0.02,
       "rr_ratio": 2.5,
       "position_size": 500.0,
-      "shares": 74.8503,
+      "shares": 75.0751,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 61.7,
+      "score": 61.8,
       "prob_band": "Medium",
       "emp_win_rate": null,
       "emp_samples": 5,
@@ -132,12 +132,12 @@
       "ema_fast": 5.52,
       "ema_slow": 5.39,
       "vol_ratio": 2.28,
-      "atr_pct": 7.53,
-      "asof": "2026-12-30 19:32 EST"
+      "atr_pct": 7.55,
+      "asof": "2026-12-30 22:18 EST"
     },
     {
       "ticker": "TRP",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 68.6447,
       "tp_price": 72.0769,
       "sl_price": 67.2718,
@@ -148,7 +148,7 @@
       "shares": 7.2839,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 57.7,
+      "score": 59.0,
       "prob_band": "Medium",
       "emp_win_rate": null,
       "emp_samples": 8,
@@ -156,13 +156,13 @@
       "macd_hist": 0.255,
       "ema_fast": 66.67,
       "ema_slow": 64.99,
-      "vol_ratio": 2.83,
+      "vol_ratio": 2.93,
       "atr_pct": 1.67,
-      "asof": "2026-12-30 19:32 EST"
+      "asof": "2026-12-30 22:18 EST"
     },
     {
       "ticker": "TRMD",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 40.4552,
       "tp_price": 42.478,
       "sl_price": 39.6461,
@@ -183,7 +183,7 @@
       "ema_slow": 36.07,
       "vol_ratio": 1.53,
       "atr_pct": 2.95,
-      "asof": "2026-12-30 19:32 EST"
+      "asof": "2026-12-30 22:18 EST"
     }
   ]
 }
