@@ -1,7 +1,7 @@
 {
-  "generated": "2027-01-01T20:57:35",
-  "market_state": "LIVE",
-  "scanned": 6850,
+  "generated": "2027-01-01T21:37:45",
+  "market_state": "POST",
+  "scanned": 6851,
   "candidates": 2,
   "risk": {
     "position_size": 500,
@@ -12,7 +12,7 @@
   "results": [
     {
       "ticker": "AOMC",
-      "market_state": "LIVE",
+      "market_state": "POST",
       "entry": 15.01,
       "tp_price": 15.7605,
       "sl_price": 14.7098,
@@ -33,11 +33,11 @@
       "ema_slow": 8.56,
       "vol_ratio": 1.74,
       "atr_pct": 12.42,
-      "asof": "2027-01-01 15:51 EST"
+      "asof": "2027-01-01 16:31 EST"
     },
     {
       "ticker": "FOX",
-      "market_state": "LIVE",
+      "market_state": "POST",
       "entry": 65.56,
       "tp_price": 68.838,
       "sl_price": 64.2488,
@@ -58,7 +58,7 @@
       "ema_slow": 61.41,
       "vol_ratio": 2.37,
       "atr_pct": 2.26,
-      "asof": "2027-01-01 15:51 EST"
+      "asof": "2027-01-01 16:31 EST"
     }
   ]
 }
