@@ -1,7 +1,7 @@
 {
-  "generated": "2027-01-01T00:56:58",
-  "market_state": "POST",
-  "scanned": 6850,
+  "generated": "2027-01-01T03:33:10",
+  "market_state": "CLOSED",
+  "scanned": 6851,
   "candidates": 2,
   "risk": {
     "position_size": 500,
@@ -12,7 +12,7 @@
   "results": [
     {
       "ticker": "AOMC",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 15.01,
       "tp_price": 15.7605,
       "sl_price": 14.7098,
@@ -33,11 +33,11 @@
       "ema_slow": 8.56,
       "vol_ratio": 1.74,
       "atr_pct": 12.42,
-      "asof": "2026-12-31 19:49 EST"
+      "asof": "2026-12-31 22:26 EST"
     },
     {
       "ticker": "FOX",
-      "market_state": "POST",
+      "market_state": "CLOSED",
       "entry": 65.56,
       "tp_price": 68.838,
       "sl_price": 64.2488,
@@ -48,7 +48,7 @@
       "shares": 7.6266,
       "risk_amt": 10.0,
       "reward_amt": 25.0,
-      "score": 55.9,
+      "score": 57.3,
       "prob_band": "Medium",
       "emp_win_rate": null,
       "emp_samples": 9,
@@ -56,9 +56,9 @@
       "macd_hist": 0.2139,
       "ema_fast": 63.65,
       "ema_slow": 61.41,
-      "vol_ratio": 2.26,
+      "vol_ratio": 2.37,
       "atr_pct": 2.26,
-      "asof": "2026-12-31 19:49 EST"
+      "asof": "2026-12-31 22:26 EST"
     }
   ]
 }
