@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T21:37:45",
+  "generated": "2027-01-02T00:54:30",
   "market_state": "POST",
   "scanned": 6851,
   "candidates": 2,
@@ -33,7 +33,7 @@
       "ema_slow": 8.56,
       "vol_ratio": 1.74,
       "atr_pct": 12.42,
-      "asof": "2027-01-01 16:31 EST"
+      "asof": "2027-01-01 19:49 EST"
     },
     {
       "ticker": "FOX",
@@ -58,7 +58,7 @@
       "ema_slow": 61.41,
       "vol_ratio": 2.37,
       "atr_pct": 2.26,
-      "asof": "2027-01-01 16:31 EST"
+      "asof": "2027-01-01 19:49 EST"
     }
   ]
 }
